@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1900" viewBox="0 0 1440 1900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="0.48" stop-color="#101827"/>
+      <stop offset="1" stop-color="#111315"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42f5b0"/>
+      <stop offset="0.55" stop-color="#39bdf8"/>
+      <stop offset="1" stop-color="#f6c453"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172033"/>
+      <stop offset="1" stop-color="#0d1320"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.22 0 0 0 0 0.75 0 0 0 0 0.95 0 0 0 .55 0"/>
+      <feBlend in="SourceGraphic"/>
+    </filter>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="1900" fill="url(#bg)"/>
+  <rect width="1440" height="1900" fill="url(#grid)"/>
+  <circle cx="1160" cy="210" r="240" fill="#39bdf8" opacity="0.10"/>
+  <circle cx="240" cy="610" r="260" fill="#42f5b0" opacity="0.08"/>
+  <circle cx="1050" cy="1260" r="280" fill="#f6c453" opacity="0.06"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="80" y="34" width="1280" height="76" rx="8" fill="#08111f" opacity="0.74" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="118" y="82" fill="#f8fafc" font-size="24" font-weight="800">AS</text>
+    <text x="205" y="82" fill="#cbd5e1" font-size="16">Home</text>
+    <text x="280" y="82" fill="#cbd5e1" font-size="16">Tech Stack</text>
+    <text x="400" y="82" fill="#cbd5e1" font-size="16">Projects</text>
+    <text x="500" y="82" fill="#cbd5e1" font-size="16">Contact</text>
+    <rect x="1180" y="53" width="132" height="38" rx="7" fill="none" stroke="#42f5b0" stroke-opacity="0.75"/>
+    <text x="1210" y="78" fill="#dcfce7" font-size="15" font-weight="700">Resume</text>
+
+    <text x="96" y="215" fill="#42f5b0" font-size="16" font-weight="800" letter-spacing="2">MERN STACK DEVELOPER</text>
+    <text x="96" y="298" fill="#f8fafc" font-size="72" font-weight="900">Building clean, fast</text>
+    <text x="96" y="382" fill="#f8fafc" font-size="72" font-weight="900">web experiences.</text>
+    <text x="96" y="436" fill="#cbd5e1" font-size="22">Full-stack developer focused on React, Node.js, Express, MongoDB,</text>
+    <text x="96" y="470" fill="#cbd5e1" font-size="22">REST APIs, responsive UI, and practical product thinking.</text>
+    <rect x="96" y="526" width="176" height="52" rx="8" fill="url(#accent)"/>
+    <text x="127" y="559" fill="#06111d" font-size="17" font-weight="900">View Projects</text>
+    <rect x="292" y="526" width="156" height="52" rx="8" fill="#101827" stroke="#ffffff" stroke-opacity="0.16"/>
+    <text x="328" y="559" fill="#f8fafc" font-size="17" font-weight="800">Contact Me</text>
+    <text x="96" y="650" fill="#94a3b8" font-size="16">Available for internships, freelance work, and junior developer roles</text>
+
+    <g transform="translate(770 185)">
+      <rect x="0" y="0" width="548" height="430" rx="10" fill="#050a12" stroke="#ffffff" stroke-opacity="0.13"/>
+      <rect x="0" y="0" width="548" height="42" rx="10" fill="#0e1728"/>
+      <circle cx="28" cy="21" r="6" fill="#ff5f57"/>
+      <circle cx="50" cy="21" r="6" fill="#febc2e"/>
+      <circle cx="72" cy="21" r="6" fill="#28c840"/>
+      <text x="390" y="27" fill="#64748b" font-size="13">portfolio.jsx</text>
+      <text x="38" y="88" fill="#64748b" font-size="16">01</text>
+      <text x="86" y="88" fill="#39bdf8" font-size="18">const</text>
+      <text x="137" y="88" fill="#f8fafc" font-size="18"> developer = {</text>
+      <text x="38" y="126" fill="#64748b" font-size="16">02</text>
+      <text x="105" y="126" fill="#42f5b0" font-size="18">role:</text>
+      <text x="170" y="126" fill="#f6c453" font-size="18">"Full Stack / MERN"</text>
+      <text x="38" y="164" fill="#64748b" font-size="16">03</text>
+      <text x="105" y="164" fill="#42f5b0" font-size="18">stack:</text>
+      <text x="170" y="164" fill="#f6c453" font-size="18">["React", "Node", "MongoDB"]</text>
+      <text x="38" y="202" fill="#64748b" font-size="16">04</text>
+      <text x="105" y="202" fill="#42f5b0" font-size="18">focus:</text>
+      <text x="170" y="202" fill="#f6c453" font-size="18">"usable, polished products"</text>
+      <text x="38" y="240" fill="#64748b" font-size="16">05</text>
+      <text x="86" y="240" fill="#f8fafc" font-size="18">}</text>
+      <rect x="86" y="292" width="374" height="72" rx="8" fill="#111827" stroke="#42f5b0" stroke-opacity="0.28"/>
+      <text x="116" y="322" fill="#cbd5e1" font-size="16">npm run build</text>
+      <text x="116" y="348" fill="#42f5b0" font-size="16">Compiled successfully. Ready to ship.</text>
+    </g>
+
+    <text x="96" y="800" fill="#f8fafc" font-size="42" font-weight="900">Known Technologies</text>
+    <text x="96" y="838" fill="#94a3b8" font-size="18">A practical MERN toolkit for building full-stack web apps.</text>
+    <g font-size="18" font-weight="800">
+      <rect x="96" y="890" width="150" height="58" rx="8" fill="#162033" stroke="#ffffff" stroke-opacity="0.09"/><text x="134" y="927" fill="#e2e8f0">React</text>
+      <rect x="268" y="890" width="150" height="58" rx="8" fill="#162033" stroke="#ffffff" stroke-opacity="0.09"/><text x="306" y="927" fill="#e2e8f0">Node.js</text>
+      <rect x="440" y="890" width="150" height="58" rx="8" fill="#162033" stroke="#ffffff" stroke-opacity="0.09"/><text x="481" y="927" fill="#e2e8f0">Express</text>
+      <rect x="612" y="890" width="150" height="58" rx="8" fill="#162033" stroke="#ffffff" stroke-opacity="0.09"/><text x="648" y="927" fill="#e2e8f0">MongoDB</text>
+      <rect x="784" y="890" width="150" height="58" rx="8" fill="#162033" stroke="#ffffff" stroke-opacity="0.09"/><text x="820" y="927" fill="#e2e8f0">Tailwind</text>
+      <rect x="956" y="890" width="150" height="58" rx="8" fill="#162033" stroke="#ffffff" stroke-opacity="0.09"/><text x="1006" y="927" fill="#e2e8f0">Git</text>
+      <rect x="1128" y="890" width="150" height="58" rx="8" fill="#162033" stroke="#ffffff" stroke-opacity="0.09"/><text x="1174" y="927" fill="#e2e8f0">JWT</text>
+    </g>
+
+    <text x="96" y="1080" fill="#f8fafc" font-size="42" font-weight="900">Featured Projects</text>
+    <text x="96" y="1118" fill="#94a3b8" font-size="18">Replace these with your real project names, screenshots, and links.</text>
+    <g transform="translate(96 1170)">
+      <rect width="382" height="286" rx="8" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.10"/>
+      <rect x="22" y="22" width="338" height="104" rx="8" fill="#0b1220" stroke="#39bdf8" stroke-opacity="0.28"/>
+      <path d="M52 91h80l36-42 48 64 34-34 55 45" fill="none" stroke="#42f5b0" stroke-width="6" stroke-linecap="round"/>
+      <text x="22" y="166" fill="#f8fafc" font-size="24" font-weight="900">E-Commerce App</text>
+      <text x="22" y="204" fill="#94a3b8" font-size="16">MERN store with auth, cart, orders,</text>
+      <text x="22" y="228" fill="#94a3b8" font-size="16">admin dashboard, and API routes.</text>
+      <text x="22" y="266" fill="#42f5b0" font-size="15" font-weight="800">React  Node  MongoDB</text>
+    </g>
+    <g transform="translate(529 1170)">
+      <rect width="382" height="286" rx="8" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.10"/>
+      <rect x="22" y="22" width="338" height="104" rx="8" fill="#0b1220" stroke="#f6c453" stroke-opacity="0.28"/>
+      <rect x="54" y="50" width="86" height="50" rx="5" fill="#39bdf8" opacity="0.8"/>
+      <rect x="158" y="50" width="86" height="50" rx="5" fill="#42f5b0" opacity="0.8"/>
+      <rect x="262" y="50" width="52" height="50" rx="5" fill="#f6c453" opacity="0.85"/>
+      <text x="22" y="166" fill="#f8fafc" font-size="24" font-weight="900">Task Manager</text>
+      <text x="22" y="204" fill="#94a3b8" font-size="16">Productivity app with CRUD tasks,</text>
+      <text x="22" y="228" fill="#94a3b8" font-size="16">filters, user sessions, and charts.</text>
+      <text x="22" y="266" fill="#42f5b0" font-size="15" font-weight="800">Express  JWT  Tailwind</text>
+    </g>
+    <g transform="translate(962 1170)">
+      <rect width="382" height="286" rx="8" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.10"/>
+      <rect x="22" y="22" width="338" height="104" rx="8" fill="#0b1220" stroke="#42f5b0" stroke-opacity="0.28"/>
+      <circle cx="100" cy="74" r="26" fill="#39bdf8"/>
+      <circle cx="192" cy="74" r="26" fill="#42f5b0"/>
+      <circle cx="284" cy="74" r="26" fill="#f6c453"/>
+      <path d="M126 74h40M218 74h40" stroke="#cbd5e1" stroke-width="4"/>
+      <text x="22" y="166" fill="#f8fafc" font-size="24" font-weight="900">Portfolio API</text>
+      <text x="22" y="204" fill="#94a3b8" font-size="16">Backend service for contact forms,</text>
+      <text x="22" y="228" fill="#94a3b8" font-size="16">project content, and analytics.</text>
+      <text x="22" y="266" fill="#42f5b0" font-size="15" font-weight="800">Node  REST  MongoDB</text>
+    </g>
+
+    <g transform="translate(96 1545)">
+      <rect width="1248" height="235" rx="10" fill="#0d1424" stroke="#ffffff" stroke-opacity="0.10"/>
+      <text x="48" y="68" fill="#f8fafc" font-size="36" font-weight="900">Let us build something useful.</text>
+      <text x="48" y="108" fill="#94a3b8" font-size="18">Contact me for opportunities, collaborations, or project work.</text>
+      <rect x="48" y="145" width="156" height="46" rx="8" fill="url(#accent)"/>
+      <text x="77" y="175" fill="#06111d" font-size="16" font-weight="900">Say Hello</text>
+      <rect x="920" y="54" width="220" height="48" rx="8" fill="#111827" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="957" y="85" fill="#e2e8f0" font-size="16" font-weight="800">GitHub Profile</text>
+      <rect x="920" y="122" width="220" height="48" rx="8" fill="#111827" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="952" y="153" fill="#e2e8f0" font-size="16" font-weight="800">LinkedIn Profile</text>
+    </g>
+  </g>
+</svg>
